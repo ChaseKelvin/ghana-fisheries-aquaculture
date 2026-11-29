@@ -39,12 +39,12 @@ Wild catch declines strongly correlate with rising SST (R² = 0.98, p < 0.0001).
 | `fig4_climate_vs_catch.png` | SST & rainfall correlation with wild catch |
 | `fig5_imports_price.png` | Fish import dependency & price trends |
 | `fig6_projection_2040.png` | Production projection to 2040 with 95% CI |
-| `qgis_fisheries_map.png` | Professional GIS map — marine, inland & aquaculture sites (QGIS) |
+
 ## Interactive Fisheries Map
 
-[![Ghana Fisheries Map](outputs/figures/ghana_fisheries_map_preview.png)](https://nbviewer.org/github/ChaseKelvin/ghana-fisheries-aquaculture/blob/main/outputs/ghana_fisheries_map.html)
+**[Open the interactive map →](https://nbviewer.org/github/ChaseKelvin/ghana-fisheries-aquaculture/blob/main/outputs/ghana_fisheries_map.html)**
 
-> 👆 Click the image above to open the full interactive map — toggle between
+> Open the link above for the full interactive map — toggle between
 > marine, inland and aquaculture layers using the top-right control.
 > Click any marker for full site details including species, production volume and threats.
 
@@ -56,13 +56,16 @@ Wild catch declines strongly correlate with rising SST (R² = 0.98, p < 0.0001).
 ghana-fisheries-aquaculture/
 │
 ├── data/
-│   └── ghana_fisheries_aquaculture.csv    # 15 parameters, 34 years
+│   ├── ghana_fisheries_aquaculture.csv    # 15 parameters, 34 years
+│   └── ghana_fisheries_sites.csv          # Site coordinates for the map
 │
 ├── notebooks/
-│   └── analysis.ipynb                     # Full analysis (10 cells, 6 figures)
+│   ├── analysis.ipynb                     # Full analysis (6 figures)
+│   └── fig7_fisheries_map.ipynb           # Folium interactive map
 │
 ├── outputs/
-│   └── figures/                           # All generated charts
+│   ├── figures/                           # All generated charts
+│   └── ghana_fisheries_map.html           # Interactive map
 │
 ├── requirements.txt
 └── README.md
@@ -99,7 +102,7 @@ Run **Cell → Run All** to generate all 6 figures.
 This project is part of a Ghana environmental data science portfolio:
 
 - **Project 1:** [Galamsey Water Contamination](https://github.com/ChaseKelvin/galamsey-water-contamination-ghana)
-- **Project 2:** [Lake Bosomtwe Risk Assessment](https://github.com/ChaseKelvin/lake-bosomtwe-water-quality)
+- **Project 2:** [Lake Bosomtwe Risk Assessment](https://github.com/ChaseKelvin/Lake-Bosomtwe-Water-Quality)
 - **Project 3:** [Urban Heat Wave Trends](https://github.com/ChaseKelvin/ghana-urban-heatwave-trends)
 - **Project 4:** Ghana Fisheries & Aquaculture ← *this project*
 
@@ -107,6 +110,6 @@ This project is part of a Ghana environmental data science portfolio:
 
 ## Author
 
-**Kelvin Chase**  
+**Kelvin Asiedu Yirenkyi**  
 Environmental Science | GIS & Remote Sensing | Ghana  
 [GitHub](https://github.com/ChaseKelvin)
